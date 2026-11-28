@@ -88,6 +88,11 @@ services:
       - key: FIREBASE_APP_ID
         sync: false
 
+      # Built-in endpoints to show. openAI is left out to hide the OpenAI provider; add it back
+      # to restore it. Custom endpoints from librechat.yaml are always shown.
+      - key: ENDPOINTS
+        value: agents,assistants,azureAssistants,azureOpenAI,google,anthropic,bedrock
+
       # Providers referenced by librechat.yaml
       - key: OPENAI_API_KEY
         sync: false
