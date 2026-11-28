@@ -59,6 +59,11 @@ services:
           name: meilisearch-ultras
           envVarKey: MEILI_MASTER_KEY
 
+      # Built-in endpoints to show. openAI is left out to hide the OpenAI provider; add it back
+      # to restore it. Custom endpoints from librechat.yaml are always shown.
+      - key: ENDPOINTS
+        value: agents,assistants,azureAssistants,azureOpenAI,google,anthropic,bedrock
+
   - type: pserv
     name: rag-api-ultras
     runtime: image
