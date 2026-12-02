@@ -956,14 +956,10 @@ endpoints:
       iconURL: "https://pixiomedia.nyc3.digitaloceanspaces.com/uploads/1780968037924-minimax-color.svg" 
       models:
         default: ["MiniMax-M3"]
-        fetch: true # Set to false to strictly use the manual list below
-        list:
-          - name: "MiniMax-M3"
-          - name: "MiniMax-M2.7"
-          - name: "MiniMax-M2.7-highspeed"
-          - name: "MiniMax-M2.5"
-          - name: "MiniMax-M2.5-highspeed"
+        # Only M3 and newer work. Fetching would list the retired M2.x models again,
+        # so add newer models to `default` by hand.
+        fetch: false
       titleConvo: true
-      titleModel: "MiniMax-M2.7-highspeed"
+      titleModel: "MiniMax-M3"
       modelDisplayLabel: "Minimax"
       summarize: false
